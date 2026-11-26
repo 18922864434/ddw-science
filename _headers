@@ -1,0 +1,8 @@
+# DDW Science · Cloudflare Pages 响应头
+# 仅被 Pages 解析，不作为静态资源提供；修改后需重新部署生效。
+
+/*
+  CDN-Cache-Control: public, max-age=600, stale-while-revalidate=86400
+
+/assets/*
+  ! CDN-Cache-Control

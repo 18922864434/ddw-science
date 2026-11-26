@@ -1,0 +1,210 @@
+# DDW Science · 低氘水研究
+
+> 完整版内容清单，供大模型一次性读取。本站内容仅用于学术交流与科学普及，不构成医疗建议。
+
+## 首页
+
+URL: https://ddw-science.com/
+
+低氘水（DDW）研究概览：自 1990 年首瓶人工低氘水以来，全球科学家围绕氘的生物学作用展开系统探索。站点汇总 113 项出版物、36 年研究历程、约 60 篇同行评议论文与 5 届国际低氘大会（ICDD）等核心数据。
+
+## 关于低氘水
+
+URL: https://ddw-science.com/about-ddw
+
+介绍氘是什么、自然界中的分布、低氘水的制备原理与安全性等基础科学常识。该页是理解低氘水（DDW）研究背景的科普总入口。
+
+## 研究进展
+
+URL: https://ddw-science.com/research
+
+汇总低氘水 36 年证据链，覆盖细胞实验、动物模型、II 期随机对照试验与 2649 例真实世界数据。页面提供证据金字塔、核心研究速查表及分方向研究进展。
+
+## 论文解读
+
+URL: https://ddw-science.com/publications
+
+低氘水研究领域约 100+ 篇已发表同行评议论文的中文解读索引，本站收录 46 篇。页面按研究方向分类，并精选 7 篇里程碑论文与全量论文列表。
+
+## 图书介绍
+
+URL: https://ddw-science.com/books
+
+收录两部已出版中文著作档案：《癌症防治——低氘水的生物学效应》（人民卫生出版社，2010）与《神奇的低氘水》（上海交通大学出版社，2023）。
+
+## 学术会议
+
+URL: https://ddw-science.com/conferences
+
+记录国际低氘大会（ICDD）五届全记录与全球学术演讲活动。会议由 HYD 主办、Gábor Somlyai 博士任科学委员会主席，汇集全球研究者。
+
+## 科学家介绍
+
+URL: https://ddw-science.com/scientist
+
+介绍匈牙利生物学家、分子生物学博士高博·索姆利艾（Gábor Somlyai）的学术履历。他是低氘生物学开创性研究者、HYD 创始人、科学总监兼 CEO。
+
+## 视频合集
+
+URL: https://ddw-science.com/videos
+
+汇集国际低氘大会（ICDD）大会演讲与国际专家访谈视频，共 21 条（ICDD 演讲 14 条、专家访谈 7 条）。视频在国内可直接播放。
+
+## 联系我们
+
+URL: https://ddw-science.com/contact
+
+提供低氘水研究学术站的联系方式，涵盖学术合作、媒体采访与文献索取。可通过 HYD 官方渠道取得联系。
+
+## 专家证言
+
+URL: https://ddw-science.com/experts
+
+收录来自 6 个国家的 8 位国际科学家对低氘水研究方向的公开学术评价。该页面体现该领域被主流科学界认真对待。
+
+## 欧盟研究项目
+
+URL: https://ddw-science.com/eu-project
+
+介绍欧盟 Horizon Europe 框架下的 Aqua-Synapse 研究项目，获欧洲研究执行机构资助 763,600 欧元，牛津大学参与。项目探索低氘水对大脑功能和神经元网络的影响。
+
+## 应用研究方向
+
+URL: https://ddw-science.com/applications
+
+梳理肿瘤之外的低氘水应用方向：运动科学（匈牙利国家赛艇队研究）、免疫探索、代谢健康与抗衰老/神经。页面标注了研究的安全边界。
+
+## 论文解读：氘浓度作为双重调节剂：耗尽和富集在 A549 肺腺癌细胞中引发不同的转录反应
+
+URL: https://ddw-science.com/papers/2024-a549-dual
+
+发表年份：2026
+期刊：Int. J. Mol. Sci., 27, 2605
+作者：Gabor I. Csonka、Ildikó Somlyai、Gábor Somlyai
+核心结论：氘耗减与氘富集在 A549 细胞中引发截然不同的转录反应，表明氘浓度本身是一种生物学信号，降低与升高分别激活不同的基因表达程序。该研究提出“氘浓度作为双重调节剂”的概念，为理解氘在生理与病理调控中的复杂性提供了新视角。
+
+## 论文解读：肺腺癌细胞响应氘浓度变化的基因表达模式
+
+URL: https://ddw-science.com/papers/2024-lung-adenocarcinoma
+
+发表年份：2025
+期刊：Int. J. Mol. Sci. 26(22), 10969
+作者：Gabor I. Csonka、András Papp、Ildikó Somlyai、Gábor Somlyai
+核心结论：氘浓度变化显著改变 A549 肺腺癌细胞中与细胞增殖、代谢和信号转导相关的基因表达模式，与 DDW 抑制肿瘤细胞增殖的表型一致。该研究从转录组层面揭示了氘浓度调控肿瘤细胞基因表达的分子机制，为理解 DDW 的抗癌作用提供了基因组学证据。
+
+## 论文解读：真实世界数据证实，将氘耗减整合到传统癌症治疗中可以成倍提高患者的生存概率
+
+URL: https://ddw-science.com/papers/2025-rwd-2649
+
+发表年份：2025
+期刊：Biomedicines 13(4), 876
+作者：Gábor Somlyai、András Papp、Ildikó Somlyai、Beáta Zs. Kovács、Mária Debrődi
+核心结论：2649 例真实世界数据显示，DDW 联合常规治疗组中位生存期为 149.0 个月（12.4 年），约为仅常规治疗组 2.4 年的 5.2 倍，跨七种以上癌种方向一致且 32 年间未发现归因于 DDW 的严重不良事件。这是迄今低氘水领域最大样本的真实世界研究，为 DDW 整合常规治疗的临床价值提供了最大规模的回顾性证据，安全性记录良好。
+
+## 论文解读：人类呼出的呼吸蒸气反映了体内水中氘浓度的变化
+
+URL: https://ddw-science.com/papers/2024-breath-test
+
+发表年份：2024
+期刊：自然科学，16(11):233-240
+作者：Gábor Somlyai、András Papp、Beáta Zs. Kovács、Ildikó Somlyai
+核心结论：呼出水蒸气中的氘含量变化与体内水氘浓度变化具有良好的相关性，能够灵敏反映饮用 DDW 后体内氘水平的下降趋势。该研究表明呼出水蒸气检测有望成为一种无创、便捷的体内氘浓度监测方法，对剂量监测与个体化方案优化具有方法学价值。
+
+## 论文解读：通过应用低氘与常规疗法相结合，可以改善多形性胶质母细胞瘤患者的中位生存时间
+
+URL: https://ddw-science.com/papers/2023-glioblastoma
+
+发表年份：2023
+期刊：Biomedicines, 11, 1989
+作者：Gábor Somlyai、Beáta Zsuzsanna Kovács、András Papp、Ildikó Somlyai
+核心结论：全组中位生存期为 30 个月（95% CI 9.4–50.5），约为文献对照 12.1–14.6 个月的 2.1–2.5 倍，早期介入亚组获益更为突出，且饮用时长与生存期呈正相关。DDW 联合常规治疗与多形性胶质母细胞瘤患者生存期延长相关，早期介入效果更突出，在预后极差的肿瘤中具有临床探索价值。
+
+## 论文解读：阻止细胞内氘浓度的增加可防止癌症相关基因的表达、肿瘤的发展和癌症患者的肿瘤复发
+
+URL: https://ddw-science.com/papers/2022-gene-expression
+
+发表年份：2022
+期刊：癌症控制，29:1-11
+作者：Beáta Zs. Kovács、László G. Puskás、Lajos I. Nagy、András Papp、Zoltán Gyöngyi、István Fórizs、György Czuppon、Ildikó Somlyai、Gábor Somlyai
+核心结论：持续饮用 DDW 维持低氘状态的患者，其癌症相关基因表达受到抑制、肿瘤发展与复发率显著低于对照组，提示阻止细胞内氘浓度回升可能有助于预防肿瘤复发。该研究支持“细胞内氘浓度是肿瘤基因表达调控因素”的假说，持续维持低氘状态可能与降低肿瘤复发风险相关。
+
+## 论文解读：氘耗减对大肠杆菌的突变率没有显著影响
+
+URL: https://ddw-science.com/papers/2021-ecoli-mutation
+
+发表年份：2021
+期刊：PLOS ONE, 16:3, 1-17
+作者：Walliyulahi Ajibola、Ildikó Karcagi、Gábor Somlyai、Ildikó Somlyai、Tamás Fehér
+核心结论：低氘条件对大肠杆菌的自发突变率没有显著影响，提示氘丰度对自发突变的影响是概率性而非确定性的，降低氘浓度不会导致突变率上升。该研究从安全性角度提供了重要证据，支持低氘水长期使用中不存在自发突变率上升的遗传风险。
+
+## 论文解读：氘耗减可抑制体外肺癌细胞的生长和迁移，并使接受常规治疗的非小细胞肺癌患者的中位生存时间延长数倍
+
+URL: https://ddw-science.com/papers/2021-lung-cancer
+
+发表年份：2021
+期刊：癌症研究与治疗杂志，9(2):12-19
+作者：Gábor Somlyai、Beáta Zs. Kovács、Ildikó Somlyai、András Papp、Lajos I. Nagy、László G. Puskás
+核心结论：体外实验显示 DDW 显著抑制肺癌细胞生长和迁移，临床部分显示联合 DDW 的非小细胞肺癌患者中位生存时间较仅常规治疗组延长数倍，两部分结果方向一致。体外与临床结果的一致性增强了 DDW 在肺癌方向的研究价值。
+
+## 论文解读：氘耗减抑制细胞增殖、RNA 和核膜更新，以提高胰腺癌的生存率
+
+URL: https://ddw-science.com/papers/2021-pancreatic-cancer
+
+发表年份：2021
+期刊：癌症控制，28:1-12
+作者：László G. Boros、Ildikó Somlyai、Beáta Zs. Kovács、László G. Puskás、Lajos I. Nagy、László Dux、Gyula Farkas、Gábor Somlyai
+核心结论：DDW 组中位生存期为 19.6 个月，约为文献报道常规治疗对照组 6.36 个月的 3.1 倍，机制涉及抑制肿瘤细胞增殖、调控 RNA 代谢与影响 TCA 循环底物代谢的多通路协同。这是该领域为数不多的将临床数据与分子机制结合的研究之一。
+
+## 论文解读：低氘水在胰岛素存在的情况下会刺激 GLUT4 易位，从而导致血糖浓度降低
+
+URL: https://ddw-science.com/papers/2021-glut4-glucose
+
+发表年份：2021
+期刊：分子和细胞生物化学，476:4507-4516
+作者：Miklós Molnár、Katalin Horváth、Tamás Dankó、Ildikó Somlyai、Beáta Zs. Kovács、Gábor Somlyai
+核心结论：在胰岛素存在时低氘水刺激 GLUT4 向细胞膜易位、促进葡萄糖摄入并降低血糖浓度，而胰岛素缺失时该效应不显著，表明其作用依赖胰岛素信号通路。该研究揭示了 DDW 通过促进胰岛素依赖的 GLUT4 易位来增强葡萄糖摄入的分子机制，为代谢综合征与糖尿病方向研究提供了机制证据。
+
+## 论文解读：全身低正常氘水平对人类代谢综合征相关和其他血液参数的影响：初步研究
+
+URL: https://ddw-science.com/papers/2020-metabolic-syndrome
+
+发表年份：2020
+期刊：分子，25, 1376
+作者：Gábor Somlyai、Ildikó Somlyai、István Fórizs、György Czuppon、András Papp、Miklós Molnár
+核心结论：饮用低氘水后患者多项代谢综合征相关血液参数呈改善趋势（血糖与血脂指标优化），体内氘水平降低与代谢参数改善之间存在关联。该研究提供了低氘水对人体代谢参数影响的初步临床证据，为后续更大规模的糖尿病干预研究奠定了基础。
+
+## 论文解读：一项关于在传统疗法之外接受氘耗减的乳腺癌患者生存情况的回顾性研究
+
+URL: https://ddw-science.com/papers/2013-breast-cancer
+
+发表年份：2013
+期刊：癌症研究与治疗杂志 2013, 1(8):194-200
+作者：K. Krempels、I. Somlyai、Z. Gyöngyi、I. Ember、K. Balog、O. Abonyi、G. Somlyai
+核心结论：在传统治疗基础上联合 DDW 的乳腺癌患者中，早期患者中位生存期达 217 个月（约 18.1 年）、晚期患者为 52 个月（约 4.3 年），约为文献中常规治疗对照组 12–31 个月的 1.7–4.3 倍。在常规治疗基础上联合 DDW 可能与乳腺癌患者生存改善相关，尤其是早期患者生存期显著延长，为该方向提供了回顾性证据。
+
+## 论文解读：氘耗减可能延迟前列腺癌的进展
+
+URL: https://ddw-science.com/papers/2011-prostate-rct
+
+发表年份：2011
+期刊：癌症治疗杂志 2, 548-556
+作者：A. Kovács、I. Guller、K. Krempels、I. Somlyai、I. Jánosi、Z. Gyöngyi、I. Szabó、I. Ember、Gábor Somlyai
+核心结论：II 期随机双盲对照试验显示 DDW 组 PSA 进展时间显著延缓、PSA 倍增时间延长，整个试验期间未发生治疗相关严重不良事件。这是低氘水研究领域证据等级最高的临床试验设计之一，在严格控制条件下确认了 DDW 延缓前列腺癌进展的效果，安全记录良好。
+
+## 论文解读：贫氘饮用水对运动员表现的影响
+
+URL: https://ddw-science.com/papers/2005-rowing-athletes
+
+发表年份：2005
+期刊：匈牙利运动医学评论 46/1:27-38
+作者：Györe I.、Somlyai G.
+核心结论：实验组在组织氧合、血糖代谢与乳酸代谢等多项指标上优于对照组，表明低氘水可能通过改善组织氧合与优化糖代谢来提升运动表现与恢复能力。这是低氘水在运动医学领域的首次人体研究，为后续运动表现方向的探索提供了初步证据。
+
+## 论文解读：天然存在的氘对于细胞的正常生长速度至关重要
+
+URL: https://ddw-science.com/papers/1993-febs-letters
+
+发表年份：1993
+期刊：FEBS Letters, 317, 1-4
+作者：Gábor Somlyai、Gábor Jancsó、György Jákli、Kornélia Vass、Balázs Barna、Viktor Lakics、Tamás Gaál
+核心结论：研究首次证明天然存在的氘对细胞正常生长速率至关重要，降低培养环境氘浓度后肿瘤细胞增殖显著受抑而正常细胞耐受良好，揭示了氘浓度与细胞增殖之间的直接关联。该论文是低氘生物学研究方向的奠基性文献，首次将氘提升为具有生物学活性的调控因子，为此后 36 年的氘耗减研究奠定了理论基础。

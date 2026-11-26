@@ -12,6 +12,13 @@ import { normalizeUrl } from './urls.mjs';
 
 const MAX_HOPS = 5;
 
+// 指纹探测专用：加随机查询串绕过边缘缓存，确保读到源站新内容（不影响可达性/308 判定）。
+const withCacheBuster = (url) => {
+  const u = new URL(url);
+  u.searchParams.set('__cb', String(Date.now()));
+  return u.toString();
+};
+
 async function request(url, { method = 'GET', config, timeoutMs = 20000 } = {}) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -175,7 +182,8 @@ export async function waitForDeployLive(items, config, logger) {
 
   while (pending.size && Date.now() < deadline) {
     const checks = await mapLimit([...pending.keys()], lc.concurrency ?? 6, async (url) => {
-      const res = await request(url, { method: 'GET', config, timeoutMs: lc.timeoutMs ?? 20000 });
+      // 逐轮刷新 __cb，避免命中边缘缓存导致指纹永远读不到新部署内容。
+      const res = await request(withCacheBuster(url), { method: 'GET', config, timeoutMs: lc.timeoutMs ?? 20000 });
       if (res.status !== 200 || !res.body) return { url, matched: false, status: res.status };
       return { url, matched: contentSignature(res.body) === pending.get(url), status: res.status };
     });
