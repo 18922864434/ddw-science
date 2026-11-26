@@ -60,6 +60,21 @@
 - 两者均为 CF 侧既有行为，不应为了工具便利去关闭；正确做法是归一化剥离 + 忽略清单（`liveCheck.ignoreUrls`）
 - 定位手法：同一 URL 换请求头后结果由不符变相符 → 先排除缓存与部署延迟，再看服务端内容协商
 
+## SEO / GEO 工具链（2026-11-26 落地）
+- 新增 `tools/seo/`：`og-meta.json`（27 页 OG 真相源）、`apply-og.mjs`（幂等注入 + `--check`）、`make-og-image.py`（Pillow 生成 1200×630 OG 图）、`build-llms.mjs`（生成 llms.txt / llms-full.txt + `--check`）
+- 27 页已全部补齐 `og:title` / `og:image` / `og:description` / `twitter:card`，共用 `assets/img/og-default.png`（59092 字节）
+- `llms.txt` 收录 27 页全量，`llms-full.txt` 逐页展开；两者均 CRLF。URL 真相源是 sitemap，展示顺序手工定义（sitemap 物理顺序是乱的）
+- 论文页 og:description 为人工重写（旧 meta 是硬截断），改文案请改 `og-meta.json` 后重跑 `apply-og.mjs`，勿手改 HTML
+- `papers/2024-a549-dual.html` 的裸引号已修为「」，DOM description 由 109 字恢复至 155 字
+
+## HTML 边缘缓存（⚠️ 尚差 Dashboard 一步）
+- 仓库根已新增 `_headers`：`CDN-Cache-Control: public, max-age=600, stale-while-revalidate=86400`，并对 `/assets/*` 用 `! CDN-Cache-Control` detach（保留其 4 小时 TTL）
+- 线上已确认该 header 生效，但 `cf-cache-status` 仍为 `DYNAMIC`：Cloudflare 默认不缓存 HTML，`_headers` 改不了缓存资格
+- **待办（用户在 Dashboard 手动）**：Caching → Cache Rules，表达式 `http.host eq "ddw-science.com" and http.request.method eq "GET" and not http.request.uri.path contains "." and not starts_with(http.request.uri.path, "/cdn-cgi/")`；Cache eligibility = Eligible for cache，Edge TTL / Browser TTL 均 Respect origin
+- 若验收出现 `REVALIDATED` 而非 `HIT`，把 Edge TTL 改为 Ignore cache-control and use this TTL = 600 秒
+- `tools/indexnow/lib/live.mjs` 的部署等待已加 `__cb` 查询串穿透边缘缓存，勿移除；否则推送后会白等 120 秒
+- 验收判据是 `cf-cache-status: HIT` + `Server-Timing` 无 `cfOrigin`，不是固定 TTFB（本机跨境 RTT 就占约 0.5 s）
+
 ## 工作习惯
 - 站点改动以精修单个页面为主（文案、SEO、结构化数据），commit message 多为日期式短描述
 - 改动前后需在线核实（`curl` 验证状态码与响应头），不依赖推断
