@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T15:21:07.909Z",
+  "updatedAt": "2026-12-17T02:02:48.645Z",
   "urls": {
     "https://ddw-science.com/": {
-      "lastSubmittedAt": "2026-12-14T15:21:07.908Z",
+      "lastSubmittedAt": "2026-12-17T02:02:48.644Z",
       "lastStatus": 200,
-      "count": 15
+      "count": 16
     },
     "https://ddw-science.com/about-ddw": {
       "lastSubmittedAt": "2026-12-14T15:21:07.908Z",
@@ -118,9 +118,9 @@
       "count": 16
     },
     "https://ddw-science.com/publications": {
-      "lastSubmittedAt": "2026-12-14T15:21:07.908Z",
+      "lastSubmittedAt": "2026-12-17T02:02:48.644Z",
       "lastStatus": 200,
-      "count": 15
+      "count": 16
     },
     "https://ddw-science.com/research": {
       "lastSubmittedAt": "2026-12-14T15:21:07.908Z",
