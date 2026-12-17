@@ -77,11 +77,14 @@
           $counters.each(function () {
             var $el = $(this);
             var target = parseInt($el.data('count'), 10);
+            var prefix = $el.data('prefix') || '';
+            var suffix = $el.data('suffix') || '';
+            if (isNaN(target)) return;
             $({ n: 0 }).animate({ n: target }, {
               duration: 1600,
               easing: 'swing',
-              step: function () { $el.text(Math.floor(this.n)); },
-              complete: function () { $el.text(target); }
+              step: function () { $el.text(prefix + Math.floor(this.n) + suffix); },
+              complete: function () { $el.text(prefix + target + suffix); }
             });
           });
         }
